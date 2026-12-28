@@ -6,7 +6,13 @@ I'm interested in how machine learning models make decisions when different sign
 
 I'm looking for **2027 internships in data science, NLP and applied machine learning** in India and abroad.
 
-## Featured project
+## Featured projects
+
+### [Multimodal Fake News Detection](https://github.com/Manjeet-13/multimodal-fake-news-detection)
+
+How much does fine-tuning help a vision-language model classify image and headline pairs? On 994 Fakeddit test posts, our team’s Qwen2.5-VL model reached **88.43% accuracy** after one epoch of QLoRA fine-tuning. The CLIP + RoBERTa baseline scored 84.51%. The tuned model corrected 88 baseline mistakes but missed 49 posts the baseline got right.
+
+[Explore the training notebook](https://github.com/Manjeet-13/multimodal-fake-news-detection/blob/main/qwen_qlora.ipynb) · [See the results and error analysis](https://github.com/Manjeet-13/multimodal-fake-news-detection#results)
 
 ### [AI Resume Screening System](https://github.com/Manjeet-13/AI-Resume-Screening-System)
 
